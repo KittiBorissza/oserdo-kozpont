@@ -1,4 +1,23 @@
-# vinext-starter
+# Őserdő Központ
+
+> **A place for nature, movement and community.**
+
+A Hungarian community-space website project that introduces the people, programme formats, shared facilities and practical information behind Őserdő.
+
+**Community · Website project · Responsive design**
+
+## What this project does
+
+- Introduces the space and the people behind it.
+- Organises programme types, community work and visitor questions.
+- Brings the information together in an accessible, coherent web experience.
+
+The website is implemented with TypeScript, React and the Vinext stack. The original framework setup and hosting instructions are kept below for maintainers.
+
+<details>
+<summary>Developer setup and hosting documentation</summary>
+
+## Vinext starter
 
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
@@ -111,3 +130,8 @@ The timeout defaults can be overridden for a controlled canary with `SITES_INSTA
 
 - [vinext Documentation](https://github.com/cloudflare/vinext)
 - [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+
+</details>
+
+---
+Built by **[Kitti Borissza](https://kitti.borissza.com)** · [More projects](https://github.com/KittiBorissza)
